@@ -16,7 +16,7 @@ name = "comparison"
 harness = false
 
 [dependencies]
-bitflags = "2.13.1"
+bitflags = "2.13.2"
 
 [dev-dependencies]
 criterion = { version = "0.8.2", default-features = false, features = ["cargo_bench_support"] }
